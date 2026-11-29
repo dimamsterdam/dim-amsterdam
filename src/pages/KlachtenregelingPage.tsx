@@ -70,7 +70,7 @@ const KlachtenregelingPage = () => {
           </ol>
           <h2 className="text-2xl font-semibold mt-8 mb-4">Artikel 8. Slotbepalingen</h2>
           <ol className="list-decimal pl-6 space-y-2">
-            <li>Deze klachtenregeling is vastgesteld door de directie van De Investeringsmaatschappij B.V. en geldt vanaf [datum vaststelling].</li>
+            <li>Deze klachtenregeling is vastgesteld door de directie van De Investeringsmaatschappij B.V. en geldt vanaf 29 november 2026.</li>
             <li>In gevallen waarin deze regeling niet voorziet, beslist de klachtenfunctionaris in de geest van deze regeling, met inachtneming van het belang van de klager.</li>
           </ol>
           <p>De Investeringsmaatschappij B.V. · Panamalaan 5F, 1019 AS Amsterdam · <a href="mailto:info@dim.amsterdam" className="text-primary hover:underline">info@dim.amsterdam</a> · +31 (0)6 1009 7454 · KvK 73734381</p>

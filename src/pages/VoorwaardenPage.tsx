@@ -130,7 +130,7 @@ const VoorwaardenPage = () => {
           <ol className="list-decimal pl-6 space-y-2">
             <li>Is een bepaling van deze voorwaarden nietig of wordt deze vernietigd, dan blijven de overige bepalingen gelden. Partijen vervangen de bepaling dan door een geldige bepaling die zo dicht mogelijk bij de bedoeling ervan komt.</li>
             <li>DIM kan deze voorwaarden wijzigen. Op een overeenkomst is steeds de versie van toepassing die gold toen de overeenkomst werd gesloten.</li>
-            <li>Deze voorwaarden gelden vanaf [datum vaststelling] en vervangen alle eerdere algemene voorwaarden van DIM.</li>
+            <li>Deze voorwaarden gelden vanaf 29 november 2026 en vervangen alle eerdere algemene voorwaarden van DIM.</li>
           </ol>
           <p>De Investeringsmaatschappij B.V. · DIM, leren en investeren in verandering</p>
         </div>
