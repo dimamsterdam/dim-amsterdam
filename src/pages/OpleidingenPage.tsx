@@ -4,7 +4,7 @@ import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 import StepCard from "@/components/StepCard";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
-import { servicesContent } from "@/content/heroContent";
+import opleidingenImage from "@/assets/opleidingen_maatwerk.png.asset.json";
 
 const facts: { label: string; value: string }[] = [
   { label: "Vorm", value: "Maatwerk voor organisaties: leiderschapsprogramma's, intervisie, teamontwikkeling en (team)coaching. Elk programma wordt samen met de opdrachtgever ontworpen." },
@@ -24,10 +24,6 @@ const facts: { label: string; value: string }[] = [
 ];
 
 const OpleidingenPage = () => {
-  const image = servicesContent.services.find(
-    (service) => service.href === "/diensten/leiderschapsontwikkeling"
-  )?.image;
-
   return (
     <PageLayout>
       <Helmet>
@@ -47,7 +43,7 @@ const OpleidingenPage = () => {
             </AnimatedSection>
             <AnimatedSection animation="fade-in" delay={0.2}>
               <AspectRatio ratio={16 / 9} className="bg-muted rounded-lg overflow-hidden shadow-lg">
-                <img src={image || "/lovable-uploads/5029aa4e-8b69-4fb3-af70-7788f0be1f0e.png"} alt="Opleidingen en maatwerk voor leidinggevenden en teams" className="object-cover w-full h-full" />
+                <img src={opleidingenImage.url} alt="Opleidingen en maatwerk voor leidinggevenden en teams" className="object-cover w-full h-full" width={1600} height={912} />
               </AspectRatio>
             </AnimatedSection>
           </div>
