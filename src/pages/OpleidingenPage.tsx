@@ -16,7 +16,7 @@ const facts: { label: string; value: string }[] = [
   { label: "Studiebelasting", value: "De bijeenkomsten zelf plus gemiddeld 1 tot 2 uur voorbereiding per bijeenkomst, zoals het voorbereiden van een casus of het lezen van een artikel. De precieze studiebelasting staat in de offerte." },
   { label: "Studiemateriaal", value: "Hand-outs, artikelen of hoofdstukken die DIM selecteert, en een instructie voor de voorbereiding. Het materiaal is bij de prijs inbegrepen en deelnemers mogen het houden voor eigen gebruik." },
   { label: "Trainer", value: "Alexli Gravemeijer, oprichter en directeur van DIM: organisatieadviseur, procesbegeleider, intervisiebegeleider en executive coach met ruim 25 jaar ervaring in de (semi)publieke sector." },
-  { label: "Kwalificatie", value: "Bij volledige deelname ontvangen deelnemers een certificaat van deelname. Dit is geen erkende kwalificatie en heeft geen civiel effect." },
+  { label: "Kwalificatie", value: "Bij volledige deelname ontvangen deelnemers op verzoek een certificaat van deelname. Dit is geen erkende kwalificatie en heeft geen civiel effect." },
   { label: "Examens en toetsen", value: "Er zijn geen interne of externe examens of toetsen, en dus ook geen herkansingen." },
   { label: "Online leren", value: "DIM biedt geen e-learning aan. Bijeenkomsten vinden fysiek plaats, of online als dat met de opdrachtgever is afgesproken." },
   { label: "Prijs", value: "Op offerte. Opleidingen van DIM zijn als CRKBO-geregistreerde instelling vrijgesteld van btw. Wat bij de prijs is inbegrepen, staat in de offerte." },
