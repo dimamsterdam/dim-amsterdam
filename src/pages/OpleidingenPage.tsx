@@ -5,11 +5,12 @@ import AnimatedSection from "@/components/AnimatedSection";
 import StepCard from "@/components/StepCard";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import opleidingenImage from "@/assets/opleidingen_maatwerk.png.asset.json";
+import crkboLogo from "@/assets/crkbo-beeldmerk.png.asset.json";
 
 const facts: { label: string; value: string }[] = [
   { label: "Vorm", value: "Maatwerk voor organisaties: leiderschapsprogramma's, intervisie, teamontwikkeling en (team)coaching. Elk programma wordt samen met de opdrachtgever ontworpen." },
   { label: "Doelgroep", value: "(Top)leidinggevenden, directies, managementteams en ervaren professionals in de (semi)publieke sector." },
-  { label: "Niveau", value: "Hbo/wo-werk- en denkniveau." },
+  { label: "Niveau", value: "HBO/ WO niveau" },
   { label: "Aanvangsniveau en vooropleiding", value: "Er zijn geen formele vooropleidingseisen. De programma's zijn bedoeld voor deelnemers met ervaring in een leidinggevende of adviserende rol." },
   { label: "Vrijstellingen", value: "Niet van toepassing: een maatwerkprogramma wordt als geheel gevolgd." },
   { label: "Duur", value: "Van één bijeenkomst tot programma's van enkele maanden tot een jaar, met bijeenkomsten van een dagdeel tot een hele dag. Het precieze aantal bijeenkomsten, de lengte en de looptijd staan in de offerte." },
@@ -40,6 +41,7 @@ const OpleidingenPage = () => {
             intervisie, teamontwikkeling en coaching voor leidinggevenden in het publieke domein. DIM is als opleidingsinstelling
             geregistreerd in het Centraal Register Kort Beroepsonderwijs (CRKBO).
               </p>
+              <img src={crkboLogo.url} alt="CRKBO geregistreerde instelling" width={140} height={121} className="mt-6 w-[140px] h-auto" />
             </AnimatedSection>
             <AnimatedSection animation="fade-in" delay={0.2}>
               <AspectRatio ratio={16 / 9} className="bg-muted rounded-lg overflow-hidden shadow-lg">
